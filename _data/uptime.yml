@@ -815,6 +815,11 @@ notes:
     type: client-beta
     text: No issues or breakages - [Steam Client Beta - November
       24th](https://store.steampowered.com/news/group/4397053/view/713418568234960322)
+  - id: 1796278274091f1hl
+    date: 2026-12-03T00:00:00
+    type: client-beta
+    text: No issues or breakages - [Steam Client Beta - December
+      2nd](https://store.steampowered.com/news/group/4397053/view/713418568234960324)
 breakHistory:
   - id: 1
     brokeDate: 2026-04-02T01:30:00.000Z
