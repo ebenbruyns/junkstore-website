@@ -830,6 +830,11 @@ notes:
     type: client-beta
     text: No issues or breakages - [Steam Client Beta - December
       8th](https://store.steampowered.com/news/group/4397053/view/713419836693155109)
+  - id: 17968775399720pvy
+    date: 2026-12-10T00:00:00
+    type: stable
+    text: No issues or breakages - [SteamOS
+      3.9.8](https://store.steampowered.com/news/app/1675200/view/687524796634759350)
 breakHistory:
   - id: 1
     brokeDate: 2026-04-02T01:30:00.000Z
