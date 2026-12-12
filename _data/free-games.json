@@ -1,18 +1,6 @@
 {
-  "generated_at": "2026-12-10T02:52:06.395Z",
+  "generated_at": "2026-12-11T19:27:34.180Z",
   "games": [
-    {
-      "id": "gp-3869",
-      "title": "Strange Antiquities",
-      "storefront": "epic",
-      "website_slug": null,
-      "store_url": "https://store.epicgames.com/p/strange-antiquities-e37660",
-      "image": "https://www.gamerpower.com/offers/1b/6b119210cd1c2.jpg",
-      "end_date": "2026-12-10T16:00:00.000Z",
-      "end_date_formatted": "Thu, 10 Dec · 16:00 UTC",
-      "first_seen": "2026-12-03 18:07:21",
-      "original_price": "$17.99"
-    },
     {
       "id": "gp-3874",
       "title": "Zi",
@@ -74,6 +62,18 @@
       "original_price": "$14.99"
     },
     {
+      "id": "gp-3879",
+      "title": "Skull and Bones Deluxe Edition",
+      "storefront": "epic",
+      "website_slug": null,
+      "store_url": "https://store.epicgames.com/p/skull-and-bones--deluxe-edition",
+      "image": "https://www.gamerpower.com/offers/1b/6b1acda17369a.jpg",
+      "end_date": "2026-12-17T16:00:00.000Z",
+      "end_date_formatted": "Thu, 17 Dec · 16:00 UTC",
+      "first_seen": "2026-12-10 17:34:23",
+      "original_price": "$39.99"
+    },
+    {
       "id": "manual_1795118594504_clem",
       "title": "CLeM",
       "storefront": "amazon",
@@ -120,6 +120,18 @@
       "end_date_formatted": "Thu, 31 Dec · 23:59 UTC",
       "first_seen": "2026-11-28 02:00:06",
       "original_price": "$6.99"
+    },
+    {
+      "id": "gp-1482",
+      "title": "Will Glow the Wisp (itchio)",
+      "storefront": "itchio",
+      "website_slug": null,
+      "store_url": "https://parttimeindie.itch.io/will-glow-the-wisp",
+      "image": "https://www.gamerpower.com/offers/1b/626ffdf25e02f.jpg",
+      "end_date": "2027-01-05T23:59:59Z",
+      "end_date_formatted": "Tue, 5 Jan · 23:59 UTC",
+      "first_seen": "2026-12-11 19:27:21",
+      "original_price": "$2.99"
     },
     {
       "id": "manual_1796322597095_warhammer-40-000-space-marine-master-crafted-edition",
@@ -180,6 +192,18 @@
       "end_date_formatted": "Sat, 9 Jan · 23:59 UTC",
       "first_seen": "2026-12-10 02:51:58",
       "original_price": "$4.99"
+    },
+    {
+      "id": "manual_1796926915648_abriss-build-to-destroy",
+      "title": "ABRISS - build to destroy",
+      "storefront": "amazon",
+      "website_slug": null,
+      "store_url": "https://luna.amazon.com/claims/abriss-epic/dp/amzn1.pg.item.46877bfd-86dc-444d-bd4e-6004abf76a9c?ingress=amzn&ref_=SM_AbrissBuildtoDestroy_S01_FGWP_CRWN",
+      "image": "https://wsrv.nl/?url=https%3A%2F%2Fcdn1.epicgames.com%2Fspt-assets%2F10bd6c140f404cb39e74ab1c82ef7bbe%2Fabriss--build-to-destroy-1q76f.jpg&w=480&output=webp&q=80",
+      "end_date": "2027-01-14T00:00:00.000Z",
+      "end_date_formatted": "Thu, 14 Jan · 00:00 UTC",
+      "first_seen": "2026-12-10 18:21:55",
+      "original_price": "$14.99"
     },
     {
       "id": "gp-2204",
