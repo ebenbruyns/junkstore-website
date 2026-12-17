@@ -840,6 +840,26 @@ notes:
     type: client-beta
     text: No issues or breakages - [Steam Client Beta - December
       11th](https://store.steampowered.com/news/group/4397053/view/712294570355852873)
+  - id: 179731043888295m4
+    date: 2026-12-15T00:00:00
+    type: client-beta
+    text: No issues or breakages - [Steam Client Beta - December
+      14th](https://store.steampowered.com/news/group/4397053/view/712294570355853434)
+  - id: 1797383274308e8s4
+    date: 2026-12-16T00:00:00
+    type: client-beta
+    text: No issues or breakages - [Steam Client Beta - December
+      15th](https://store.steampowered.com/news/group/4397053/view/680770007290871809)
+  - id: 179745526812319z4
+    date: 2026-12-16T00:00:00
+    type: client-beta
+    text: No issues or breakages - [Steam Client Beta - December
+      16th](https://store.steampowered.com/news/group/4397053/view/680770007290872364)
+  - id: 179745551870823jo
+    date: 2026-12-16T00:00:00
+    type: client-stable
+    text: No issues or breakages - [Steam Client Update - December
+      16th](https://store.steampowered.com/news/app/593110/view/678517573151623452)
 breakHistory:
   - id: 1
     brokeDate: 2026-04-02T01:30:00.000Z
